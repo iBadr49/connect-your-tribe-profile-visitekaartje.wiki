@@ -37,8 +37,10 @@ const data = await fetch(url).then((response) => response.json())
 ```node
 
 <div id="card">
+  // avatar 'logo' uit de Api halen
   <img src= "<%= member.avatar %>" alt="avatar van <%= member.name %>" />
   <div class="text">
+  // mijn naam en bio uit de Api halen
   <h2> <%= member.name %> </h2> 
   <p> <%= member.bio.html %> </p>
   </div>
@@ -53,4 +55,4 @@ Mijn Visitekaartje is gepubliceerd via cyclic: https://good-jade-perch-gown.cycl
 
 ## Testen
 
-Mijn Website is getest door mijn klasgenoten & Koop, ik heb wat feedback gekregen, nu ben er mee bezig om all die issue te verwerken.
+Met **npm start** heb ik op de live-server gekeken en door mijn klasgenoten & Koop getest, ik heb wat feedback gekregen, nu ben er mee bezig om all die issue te verwerken.
