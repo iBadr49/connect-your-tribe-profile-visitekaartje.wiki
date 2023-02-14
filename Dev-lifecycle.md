@@ -49,7 +49,7 @@ const data = await fetch(url).then((response) => response.json())
 
 ## Integreren
 
-Mijn Visitekaartje is online te vinden op: https://good-jade-perch-gown.cyclic.app/
+Mijn Visitekaartje is gepubliceerd via cyclic: https://good-jade-perch-gown.cyclic.app/
 
 ## Testen
 
