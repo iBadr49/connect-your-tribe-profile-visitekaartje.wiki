@@ -1,8 +1,5 @@
-# Mijn updated Visitekaartje
-
-***
-
-**🗺️ Snel je weg vinden:**
+# Mijn Updated Visitekaartje
+## Vind je weg  
 
 🧩 [Opdracht](https://github.com/iBadr49/connect-your-tribe-profile-card/wiki/Dev-lifecycle#opdracht) 
 
